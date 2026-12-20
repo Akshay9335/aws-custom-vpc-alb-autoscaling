@@ -4,6 +4,10 @@ A highly available AWS network built from scratch using AWS services: a custom V
 
 LinkedIn project post with diagram and screenshots: https://lnkd.in/p/dmhEitxg
 
+## Architecture diagram
+
+![AWS VPC resource map showing the VPC, public and private subnets across two Availability Zones, route tables and network connections](https://media.licdn.com/dms/image/v2/D5622AQGCYoWWpfbl_Q/feedshare-shrink_800/B56Z8.RYErGUAc-/0/1783456170503?e=2147483647&v=beta&t=N9kIT-Xw-nZtPkVTfyJCJPdmp0N6KE0WLtKIZsLv9f8)
+
 ## Architecture
 - Custom VPC with CIDR block `10.0.0.0/16`
 - 2 public subnets and 2 private subnets across 2 Availability Zones
